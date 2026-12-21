@@ -1,7 +1,7 @@
 药理学六格卡 · 傻瓜版使用说明
 
 一、打开
-电脑或手机浏览器打开：https://philomute.github.io/-
+电脑或手机浏览器打开：https://philomute.github.io/pharm6cards/
 打不开就复制到 Edge、Chrome、Safari 浏览器里打开。
 
 二、怎么开始

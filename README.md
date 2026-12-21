@@ -6,7 +6,9 @@
 
 ## 怎么打开
 
-双击 `启动六格卡.bat`，或直接双击 `index.html`。推荐用 Edge / Chrome。
+在线版：https://philomute.github.io/pharm6cards/
+
+本地离线：双击 `启动六格卡.bat`，或直接双击 `index.html`。推荐用 Edge / Chrome。
 
 ## 模块与内容
 
