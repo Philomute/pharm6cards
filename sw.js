@@ -1,5 +1,5 @@
 /* 药理学六格卡 PWA service worker：静态资源离线缓存。 */
-const CACHE = 'pharm6cards-v2';
+const CACHE = 'pharm6cards-v3';
 const ASSETS = [
   './',
   './index.html',
