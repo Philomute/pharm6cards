@@ -248,6 +248,7 @@ button:focus-visible, textarea:focus-visible {
   border: 1px solid #eadcc1;
   transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
 }
+.exam-link-pdf { background: linear-gradient(135deg, #eef7f3, #e7f2ee); border-color: #cfe3db; }
 .exam-link:hover {
   border-color: #d7b985;
   transform: translateY(-1px);
@@ -14560,6 +14561,14 @@ window.PHARM_SINGLE = true;
       '<span class="exam-kicker">题库考情</span>' +
       '<strong>最常考什么</strong>' +
       '<span class="exam-arrow">看考情地图 →</span>' +
+      '</a>' +
+      '</div>') +
+      (window.PHARM_SINGLE ? '' :
+      '<div class="panel exam-entry">' +
+      '<a class="exam-link exam-link-pdf" href="资料/药理学知识点_修订版.pdf" target="_blank" rel="noopener">' +
+      '<span class="exam-kicker">配套资料</span>' +
+      '<strong>药理学知识点修订版</strong>' +
+      '<span class="exam-arrow">打开 PDF →</span>' +
       '</a>' +
       '</div>'),
       '<div class="panel">',

@@ -236,6 +236,7 @@ button:focus-visible, textarea:focus-visible {
   border: 1px solid #eadcc1;
   transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
 }
+.exam-link-pdf { background: linear-gradient(135deg, #eef7f3, #e7f2ee); border-color: #cfe3db; }
 .exam-link:hover {
   border-color: #d7b985;
   transform: translateY(-1px);

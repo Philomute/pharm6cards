@@ -400,6 +400,14 @@
       '<strong>最常考什么</strong>' +
       '<span class="exam-arrow">看考情地图 →</span>' +
       '</a>' +
+      '</div>') +
+      (window.PHARM_SINGLE ? '' :
+      '<div class="panel exam-entry">' +
+      '<a class="exam-link exam-link-pdf" href="资料/药理学知识点_修订版.pdf" target="_blank" rel="noopener">' +
+      '<span class="exam-kicker">配套资料</span>' +
+      '<strong>药理学知识点修订版</strong>' +
+      '<span class="exam-arrow">打开 PDF →</span>' +
+      '</a>' +
       '</div>'),
       '<div class="panel">',
       '<div class="panel-title">卡片导航 <span class="panel-count">' + visible.length + ' 张</span></div>',
