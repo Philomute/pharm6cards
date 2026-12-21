@@ -1,0 +1,7 @@
+# 本地测试产物与临时文件（不发布到 GitHub）
+qa/
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

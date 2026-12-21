@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="药理学六格卡训练器：按模块进行药理学温习与自测。">
+  <meta name="theme-color" content="#155e55">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="药理六格卡">
+  <title>药理学六格卡</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>请启用 JavaScript 后使用本页。</noscript>
+  <script src="engine.js"></script>
+  <script src="data.js"></script>
+  <script src="data-module02.js"></script>
+  <script src="data-module03.js"></script>
+  <script src="data-module04.js"></script>
+  <script src="data-module05.js"></script>
+  <script src="data-module06.js"></script>
+  <script src="data-module07.js"></script>
+  <script src="data-module08.js"></script>
+  <script src="data-module09.js"></script>
+  <script src="data-module10.js"></script>
+  <script src="data-module11.js"></script>
+  <script src="data-module12.js"></script>
+  <script src="data-module13.js"></script>
+  <script src="data-module14.js"></script>
+  <script src="data-module15.js"></script>
+  <script src="data-module16.js"></script>
+  <script src="data-module17.js"></script>
+  <script src="data-module18.js"></script>
+  <script src="data-module19.js"></script>
+  <script src="modules.js"></script>
+  <script src="app.js"></script>
+  <script src="pwa.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    }
+  </script>
+</body>
+</html>
